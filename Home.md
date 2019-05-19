@@ -8,6 +8,20 @@ Con este trabajo nuestro objetivo principal era poder aplicar a la práctica tod
 poder ver la utilidad del uso de la informática a nuestro uso diario. Así mismo, mejorar con el uso de funciones 
 y punteros para poder hacer una simplificación del código que nos ayude no solo a comprender mejor el código sino con la posibilidad de aplicarlos a otro códigos.
 
+**GUÍA DE UTILIZACIÓN DEL PROGRAMA**
+El programa empieza con la intro del nombre del restaurante y un menú de 4 opciones:
+1. Escoger Menú
+2. Mostrar lista de pedidos
+3. Pagar
+4. Salir
+
+Siendo el cliente, en la **opción 1: _Escoger menú_**   elegimos el menú que queremos, _Adulto o Infantil_ , si elegimos Infantil, el programa volverá al menú principal pues ya viene diseñado.
+Por lo contrario, si escogemos Adulto, el programa te preguntará que _Principal_ quieres, a elegir entre uno de los 5 cachopos disponibles, entre ellos _Vegano_. Si seleccionas este, se saltará la próxima opción, la de tipo de _Carne_.Después habrá otra opciones como la _Guarnición_, _si quieres ingrediente _Extra_  y la _Bebida_ que deseas.
+
+Una vez acabado todo el pedido del menú, el programa vuelve al menú principal, donde tienes la opción de seguir pidiendo o escoger la **opción 2: Mostrar lista de pedidos** en donde el programa te mostrará por pantalla los pedidos o la **opción 3 : Pagar** en donde el programa preguntará si tiene algún código promocional. Si dispones de uno, el programa aplicará el descuento y te mostrará el precio final a pagar.
+
+La **opción 4: Salir**  para el programa.
+
 **CONTENIDO DEL CÓDIGO:**
 En primer lugar hemos introducido las _librerías_: **<string.h>**, para poder usar funciones como strcpy o strcmp 
 para copiar o comparar cadenas, **<stdlib.h>** para usar la función system para poder cambiar el color de la 
