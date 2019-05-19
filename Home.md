@@ -18,7 +18,7 @@ todo el programa sin necesidad de ir cambiando esa variable una a una por todo e
 Siguiendo el orden, hemos declarado _estructuras_ , una para los códigos promocionales , Descuentos, y otra en la 
 que se incluyen todos los elementos del menú, Recibo, donde todos los elementos menos el precio son vectores.
 
-Tras esto, implementamos las funciones que vamos a usar:
+Tras esto, implementamos las _funciones_ que vamos a usar:
 * INTRO: `void intro()` con esta función que muestra el nombre del restaurante nos evitamos tener que estar 
                poniéndolo en cada cambio de pantalla.Es una función que no recibe ni devuelve nada.
 * INICIO: `char inicio (int a)` esta función saluda al cliente teniendo en cuenta si es la primera vez. .Recibe 
@@ -40,6 +40,7 @@ Tras esto, implementamos las funciones que vamos a usar:
 * HISTOTICKET: `void histoticket (Recibo x[],int a,float b)`.En esta función copiamos todos los pedidos y el 
                      precio total al fichero _histoticket_.
 
-
+Por último, hemos hecho uso de _ficheros_ .Hemos usado un fichero bloc de notas : _histoticket_  al que accedemos a través de la función histoticket, a la que llamamos en el main en el momento en el que el cliente pulsa la opción 3, Pagar.En él se van guardando los pedidos de los clientes, así como el precio total de cada uno de ellos. Los datos se guardan por filas, es decir, en cada fila cada menú escogido por el cliente y por último el precio. 
+El fichero lo usamos como historial para el restaurante, para poder hacer backup de todo lo que han servido y cobrado.
 
 
