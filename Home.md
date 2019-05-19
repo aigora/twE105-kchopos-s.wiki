@@ -40,5 +40,6 @@
                     descuento asociado al código y luego en la opción de pagar, se le aplicará al precio total final.
      * HISTOTICKET: `void histoticket (Recibo x[],int a,float b)`.En esta función copiamos todos los pedidos y el 
                      precio total al fichero _histoticket_.
+**djfjdf**
 
 
