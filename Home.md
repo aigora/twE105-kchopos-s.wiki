@@ -10,8 +10,8 @@ y punteros para poder hacer una simplificación del código que nos ayude no sol
 
 **CONTENIDO DEL CÓDIGO:**
 En primer lugar hemos introducido las _librerías_: **<string.h>**, para poder usar funciones como strcpy o strcmp 
-para copiar o comparar cadenas, y **<stdlib.h>** para usar la función system para poder cambiar el color de la 
-consola.
+para copiar o comparar cadenas, **<stdlib.h>** para usar la función system para poder cambiar el color de la 
+consola y **<stdbool.h>** para poder añadir booleanos.
  Además hemos definido _constantes_ `#define NUM_COD` que nos permite cambiar el numero de códigos de descuento en 
 todo el programa sin necesidad de ir cambiando esa variable una a una por todo el código.
     
@@ -39,6 +39,7 @@ Tras esto, implementamos las funciones que vamos a usar:
                     descuento asociado al código y luego en la opción de pagar, se le aplicará al precio total final.
 * HISTOTICKET: `void histoticket (Recibo x[],int a,float b)`.En esta función copiamos todos los pedidos y el 
                      precio total al fichero _histoticket_.
+
 
 
 
