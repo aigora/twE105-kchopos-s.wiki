@@ -17,9 +17,24 @@ El programa empieza con la intro del nombre del restaurante y un menú de 4 opci
 4. Salir
 
 Siendo el cliente, en la **opción 1: _Escoger menú_**   elegimos el menú que queremos, _Adulto o Infantil_ , si elegimos Infantil, el programa volverá al menú principal pues ya viene diseñado.
-Por lo contrario, si escogemos Adulto, el programa te preguntará que _Principal_ quieres, a elegir entre uno de los 5 cachopos disponibles, entre ellos _Vegano_. Si seleccionas este, se saltará la próxima opción, la de tipo de _Carne_.Después habrá otra opciones como la _Guarnición_, _si quieres ingrediente _Extra_  y la _Bebida_ que deseas.
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/02-menu.PNG)
 
-Una vez acabado todo el pedido del menú, el programa vuelve al menú principal, donde tienes la opción de seguir pidiendo o escoger la **opción 2: Mostrar lista de pedidos** en donde el programa te mostrará por pantalla los pedidos o la **opción 3 : Pagar** en donde el programa preguntará si tiene algún código promocional. Si dispones de uno, el programa aplicará el descuento y te mostrará el precio final a pagar.
+Por lo contrario, si escogemos Adulto, el programa te preguntará que _Principal_ quieres, a elegir entre uno de los 5 cachopos disponibles, entre ellos _Vegano_. Si seleccionas este, se saltará la próxima opción, la de tipo de _Carne_.
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/03-principal.PNG)
+
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/04-carne.PNG)
+
+Después habrá otra opciones como la _Guarnición_, _si quieres ingrediente _Extra_  y la _Bebida_ que deseas.
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/05-guarnicion.PNG)
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/06-extra.PNG)
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/07-bebida.PNG)
+
+Una vez acabado todo el pedido del menú, el programa vuelve al menú principal, donde tienes la opción de seguir pidiendo o escoger:
+la **opción 2: Mostrar lista de pedidos** en donde el programa te mostrará por pantalla los pedidos
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/08-listapedidos.PNG)
+ o la **opción 3 : Pagar** en donde el programa preguntará si tiene algún código promocional. Si dispones de uno, el programa aplicará el descuento y te mostrará el precio final a pagar.
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/09-codigoprom.PNG)
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/10-descuento.PNG)
 
 La **opción 4: Salir**  para el programa.
 
