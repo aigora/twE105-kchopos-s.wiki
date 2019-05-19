@@ -10,6 +10,7 @@ y punteros para poder hacer una simplificación del código que nos ayude no sol
 
 **GUÍA DE UTILIZACIÓN DEL PROGRAMA**
 El programa empieza con la intro del nombre del restaurante y un menú de 4 opciones:
+![](https://github.com/aigora/twE105-kchopos-s/blob/master/images/01-menu%20principal.PNG)
 1. Escoger Menú
 2. Mostrar lista de pedidos
 3. Pagar
