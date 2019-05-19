@@ -1,13 +1,12 @@
  # KACHOPO´S
 
-         Durante este ultimo cuatrimestre hemos estado haciendo este programa que consiste en un restaurante
-      de comida rápida llamado **Kachopo´s**. En el programa es posible escoger diferentes tipos de menús de cachopos 
-      haciendo los cambios personales que gusten así como poder ver la lista de productos seleccionados y con 
-      posibilidad de aplicar descuentos al precio final.
-       Con este trabajo nuestro objetivo principal era poder aplicar a la práctica todo lo aprendido en la asignatura, 
-      poder ver la utilidad del uso de la informática a nuestro uso diario. Así mismo, mejorar con el uso de funciones 
-      y punteros para poder hacer una simplificación del código que nos ayude no solo a comprender mejor el código si 
-      no con la posibilidad de aplicarlos a otro códigos.
+ Durante este ultimo cuatrimestre hemos estado haciendo este programa que consiste en un restaurante
+de comida rápida llamado **Kachopo´s**. En el programa es posible escoger diferentes tipos de menús de cachopos 
+haciendo los cambios personales que gusten así como poder ver la lista de productos seleccionados y con 
+posibilidad de aplicar descuentos al precio final.
+Con este trabajo nuestro objetivo principal era poder aplicar a la práctica todo lo aprendido en la asignatura, 
+poder ver la utilidad del uso de la informática a nuestro uso diario. Así mismo, mejorar con el uso de funciones 
+y punteros para poder hacer una simplificación del código que nos ayude no solo a comprender mejor el código sino con la posibilidad de aplicarlos a otro códigos.
 
       **CONTENIDO DEL CÓDIGO:**
     En primer lugar hemos introducido las _librerías_: **<string.h>**, para poder usar funciones como strcpy o strcmp 
@@ -40,6 +39,6 @@
                     descuento asociado al código y luego en la opción de pagar, se le aplicará al precio total final.
      * HISTOTICKET: `void histoticket (Recibo x[],int a,float b)`.En esta función copiamos todos los pedidos y el 
                      precio total al fichero _histoticket_.
-**djfjdf**
+
 
 
