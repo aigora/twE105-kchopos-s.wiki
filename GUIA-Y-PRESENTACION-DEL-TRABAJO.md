@@ -11,7 +11,8 @@
 
       **CONTENIDO DEL CÓDIGO:**
     En primer lugar hemos introducido las _librerías_: **<string.h>**, para poder usar funciones como strcpy o strcmp 
-    para copiar o comparar cadenas, y **<stdlib.h>** para usar la función system o exit.
+    para copiar o comparar cadenas, y **<stdlib.h>** para usar la función system para poder cambiar el color de la 
+    consola.
     Además hemos definido _constantes_ `#define NUM_COD` que nos permite cambiar el numero de códigos de descuento en 
     todo el programa sin necesidad de ir cambiando esa variable una a una por todo el código.
     
@@ -24,8 +25,10 @@
               número de iteraciones que lleva el programa.
      * MENINICIO: esta función permite que vuelva a salir el menú al finalizar un pedido sin necesidad de volver a 
                   escribirlo, por eso tampoco recibe ni devuelve nada.`int meninicio ()`.
-     * MENU: cuando el usuario escoge la opción 1, aparecerá esta función `void menu (Recibo *x)`. Tras esta función, aparecerán las funciones PRINCIPAL, CARNE, GUARNICION,, EXTRA y BEBIDA. Todas ellas reciben la estructura Recibo, pues en ellas se 
-     * LISTACOMPRA:
+     * MENU: cuando el usuario escoge la opción 1, aparecerá esta función `void menu (Recibo *x)`. Tras esta función, 
+             aparecerán las funciones PRINCIPAL, CARNE, GUARNICION,, EXTRA y BEBIDA. Todas ellas reciben la estructura 
+             Recibo, pues guardan en la estructura los elementos seleccionados por el cliente.
+     * LISTACOMPRA: 
      * CONTTOT:
      * CODIGOPROM:
      * HISTOTICKET:
